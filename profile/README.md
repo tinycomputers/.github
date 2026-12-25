@@ -39,4 +39,4 @@ More are on the way.
 
 Built by [Dineth Hettiarachchi](https://github.com/deaneeth) · [deaneeth.dev](https://deaneeth.dev)
 
-Explore all five projects and try simplified interactive explanations at [tinycomputers.vercel.app](https://tinycomputers.vercel.app). Star a project to follow its progress.
+See the real chips run, right in the page, at [tinycomputers.vercel.app](https://tinycomputers.vercel.app). Star a project to follow its progress.
